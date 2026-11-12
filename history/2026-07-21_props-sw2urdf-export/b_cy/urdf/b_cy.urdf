@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="b_cy">
+  <link
+    name="b_link">
+    <inertial>
+      <origin
+        xyz="5.81917895226714E-17 8.91764993947103E-06 0.00945527294392016"
+        rpy="0 0 0" />
+      <mass
+        value="0.280342917352886" />
+      <inertia
+        ixx="0.000438300098266694"
+        ixy="3.04910883875324E-19"
+        ixz="-1.20018082075724E-19"
+        iyy="0.000436340120560819"
+        iyz="2.36381823595005E-08"
+        izz="0.000104099389241408" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://b_cy/meshes/b_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 0 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://b_cy/meshes/b_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+</robot>

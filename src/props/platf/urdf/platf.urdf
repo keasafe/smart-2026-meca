@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<robot name="platf">
+
+  <link name="platform_link">
+    <inertial>
+      <origin
+        xyz="-0.000457086181397856 0.339618652883415 0.333662170414989"
+        rpy="0 0 0"/>
+
+      <mass value="452.164938677923"/>
+
+      <inertia
+        ixx="33.6282968352055"
+        ixy="-0.000152862197129406"
+        ixz="0.000656419846135964"
+        iyy="53.7316141376362"
+        iyz="0.00623672416491108"
+        izz="54.7116652872089"/>
+    </inertial>
+
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+
+      <geometry>
+        <mesh filename="package://platf/meshes/visual/platform_link.STL"/>
+      </geometry>
+
+      <material name="white">
+        <color rgba="1 1 1 1"/>
+      </material>
+    </visual>
+
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+
+      <geometry>
+        <mesh filename="package://platf/meshes/collision/platform_link.STL"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <gazebo>
+    <static>true</static>
+  </gazebo>
+
+  <!-- Gazebo contact friction for the platform surface. -->
+  <gazebo reference="platform_link">
+    <mu1>0.0</mu1>
+    <mu2>0.0</mu2>
+  </gazebo>
+
+</robot>

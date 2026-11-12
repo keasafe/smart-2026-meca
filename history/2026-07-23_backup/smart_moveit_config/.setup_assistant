@@ -1,0 +1,25 @@
+moveit_setup_assistant_config:
+  urdf:
+    package: smart
+    relative_path: urdf/smart.urdf
+  srdf:
+    relative_path: config/smart.srdf
+  package_settings:
+    author_name: smart
+    author_email: 204730350+keasafe@users.noreply.github.com
+    generated_timestamp: 1784640759
+  control_xacro:
+    command:
+      - position
+    state:
+      - position
+      - velocity
+  modified_urdf:
+    xacros:
+      - control_xacro
+  control_xacro:
+    command:
+      - position
+    state:
+      - position
+      - velocity

@@ -1,0 +1,22 @@
+# Default initial positions for smart's ros2_control fake system
+
+initial_positions:
+  L_arm_joint: 0
+  L_elbow_joint: 0
+  L_gripper_joint1: 0
+  L_gripper_joint2: 0
+  L_shoulder_joint1: 0
+  L_shoulder_joint2: 0
+  L_wrist_joint1: 0
+  L_wrist_joint2: 0
+  L_wrist_joint3: 0
+  R_arm_joint: 0
+  R_elbow_joint: 0
+  R_gripper_joint1: 0
+  R_gripper_joint2: 0
+  R_shoulder_joint1: 0
+  R_shoulder_joint2: 0
+  R_wrist_joint1: 0
+  R_wrist_joint2: 0
+  R_wrist_joint3: 0
+  spine_joint: 0.250

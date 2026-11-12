@@ -1,0 +1,110 @@
+# This config file is used by ros2_control
+controller_manager:
+  ros__parameters:
+    update_rate: 100  # Hz
+
+    dual_arm_controller:
+      type: joint_trajectory_controller/JointTrajectoryController
+
+
+    left_arm_controller:
+      type: joint_trajectory_controller/JointTrajectoryController
+
+
+    right_arm_controller:
+      type: joint_trajectory_controller/JointTrajectoryController
+
+
+    left_hand_controller:
+      type: joint_trajectory_controller/JointTrajectoryController
+
+
+    right_hand_controller:
+      type: joint_trajectory_controller/JointTrajectoryController
+
+
+    joint_state_broadcaster:
+      type: joint_state_broadcaster/JointStateBroadcaster
+
+dual_arm_controller:
+  ros__parameters:
+    joints:
+      - spine_joint
+      - L_shoulder_joint1
+      - L_shoulder_joint2
+      - L_elbow_joint
+      - L_arm_joint
+      - L_wrist_joint1
+      - L_wrist_joint2
+      - L_wrist_joint3
+      - L_gripper_joint1
+      - L_gripper_joint2
+      - R_shoulder_joint1
+      - R_shoulder_joint2
+      - R_elbow_joint
+      - R_arm_joint
+      - R_wrist_joint1
+      - R_wrist_joint2
+      - R_wrist_joint3
+      - R_gripper_joint1
+      - R_gripper_joint2
+    command_interfaces:
+      - position
+    state_interfaces:
+      - position
+      - velocity
+    allow_nonzero_velocity_at_trajectory_end: true
+left_arm_controller:
+  ros__parameters:
+    joints:
+      - L_shoulder_joint1
+      - L_shoulder_joint2
+      - L_elbow_joint
+      - L_arm_joint
+      - L_wrist_joint1
+      - L_wrist_joint2
+      - L_wrist_joint3
+    command_interfaces:
+      - position
+    state_interfaces:
+      - position
+      - velocity
+    allow_nonzero_velocity_at_trajectory_end: true
+right_arm_controller:
+  ros__parameters:
+    joints:
+      - R_shoulder_joint1
+      - R_shoulder_joint2
+      - R_elbow_joint
+      - R_arm_joint
+      - R_wrist_joint1
+      - R_wrist_joint2
+      - R_wrist_joint3
+    command_interfaces:
+      - position
+    state_interfaces:
+      - position
+      - velocity
+    allow_nonzero_velocity_at_trajectory_end: true
+left_hand_controller:
+  ros__parameters:
+    joints:
+      - L_gripper_joint1
+      - L_gripper_joint2
+    command_interfaces:
+      - position
+    state_interfaces:
+      - position
+      - velocity
+    allow_nonzero_velocity_at_trajectory_end: true
+right_hand_controller:
+  ros__parameters:
+    joints:
+      - R_gripper_joint1
+      - R_gripper_joint2
+    command_interfaces:
+      - position
+    state_interfaces:
+      - position
+      - velocity
+    allow_nonzero_velocity_at_trajectory_end: true

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="a_cy">
+  <link
+    name="a_link">
+    <inertial>
+      <origin
+        xyz="1.54659597484984E-18 1.19242334599224E-05 0.00421437197668788"
+        rpy="0 0 0" />
+      <mass
+        value="0.209657082647113" />
+      <inertia
+        ixx="0.000220044128282584"
+        ixy="-0.697592364923696E-20"
+        ixz="-0.179103331390323E-20"
+        iyy="0.000218084158093167"
+        iyz="0.105359299417637E-07"
+        izz="0.961472253205491E-04" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://a_cy/meshes/visual/a_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0 1 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://a_cy/meshes/visual/a_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+
+  <gazebo reference="a_link">
+    <mu1>0.8</mu1>
+    <mu2>0.8</mu2>
+    <kp>100000.0</kp>
+    <kd>20.0</kd>
+    <minDepth>0.0001</minDepth>
+    <maxVel>0.02</maxVel>
+  </gazebo>
+
+</robot>

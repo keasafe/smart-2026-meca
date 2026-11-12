@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="plllll">
+  <link
+    name="platform_link">
+    <inertial>
+      <origin
+        xyz="-0.0281038349618463 -0.0423751400653059 -0.0916019459600649"
+        rpy="0 0 0" />
+      <mass
+        value="459.16365182678" />
+      <inertia
+        ixx="33.7337123829015"
+        ixy="0.00174838472085911"
+        ixz="-0.00148429134581726"
+        iyy="53.8168344351759"
+        iyz="0.0136921862346366"
+        izz="54.8129790964696" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://plllll/meshes/platform_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://plllll/meshes/platform_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+</robot>

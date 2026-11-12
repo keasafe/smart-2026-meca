@@ -1,0 +1,367 @@
+controller_manager:
+  ros__parameters:
+    update_rate: 100
+
+    joint_state_broadcaster:
+      type: joint_state_broadcaster/JointStateBroadcaster
+
+    dual_arm_controller:
+      type: joint_trajectory_controller/JointTrajectoryController
+
+    left_arm_controller:
+      type: joint_trajectory_controller/JointTrajectoryController
+
+    right_arm_controller:
+      type: joint_trajectory_controller/JointTrajectoryController
+
+    left_hand_controller:
+      type: joint_trajectory_controller/JointTrajectoryController
+
+    right_hand_controller:
+      type: joint_trajectory_controller/JointTrajectoryController
+
+
+# ============================================================
+# Dual Arm Controller
+#
+# 양쪽 hand controller를 항상 active 상태로 유지하기 위해
+# 그리퍼 관절은 dual_arm_controller에서 제외합니다.
+#
+# spine 1축
+# 왼팔 7축
+# 오른팔 7축
+#
+# 총 15축
+# ============================================================
+
+dual_arm_controller:
+  ros__parameters:
+    joints:
+      - spine_joint
+
+      # Left arm
+      - L_shoulder_joint1
+      - L_shoulder_joint2
+      - L_elbow_joint
+      - L_arm_joint
+      - L_wrist_joint1
+      - L_wrist_joint2
+      - L_wrist_joint3
+
+      # Right arm
+      - R_shoulder_joint1
+      - R_shoulder_joint2
+      - R_elbow_joint
+      - R_arm_joint
+      - R_wrist_joint1
+      - R_wrist_joint2
+      - R_wrist_joint3
+
+    command_interfaces:
+      - position
+
+    state_interfaces:
+      - position
+      - velocity
+
+    state_publish_rate: 50.0
+    action_monitor_rate: 20.0
+
+    allow_partial_joints_goal: false
+    allow_integration_in_goal_trajectories: true
+    allow_nonzero_velocity_at_trajectory_end: true
+
+    constraints:
+      stopped_velocity_tolerance: 0.05
+      goal_time: 2.0
+
+      spine_joint:
+        trajectory: 0.15
+        goal: 0.03
+
+      L_shoulder_joint1:
+        trajectory: 0.1
+        goal: 0.05
+
+      L_shoulder_joint2:
+        trajectory: 0.1
+        goal: 0.05
+
+      L_elbow_joint:
+        trajectory: 0.1
+        goal: 0.05
+
+      L_arm_joint:
+        trajectory: 0.1
+        goal: 0.05
+
+      L_wrist_joint1:
+        trajectory: 0.1
+        goal: 0.05
+
+      L_wrist_joint2:
+        trajectory: 0.1
+        goal: 0.05
+
+      L_wrist_joint3:
+        trajectory: 0.1
+        goal: 0.05
+
+      R_shoulder_joint1:
+        trajectory: 0.1
+        goal: 0.05
+
+      R_shoulder_joint2:
+        trajectory: 0.1
+        goal: 0.05
+
+      R_elbow_joint:
+        trajectory: 0.1
+        goal: 0.05
+
+      R_arm_joint:
+        trajectory: 0.1
+        goal: 0.05
+
+      R_wrist_joint1:
+        trajectory: 0.1
+        goal: 0.05
+
+      R_wrist_joint2:
+        trajectory: 0.1
+        goal: 0.05
+
+      R_wrist_joint3:
+        trajectory: 0.1
+        goal: 0.05
+
+
+# ============================================================
+# Left Arm Controller
+# ============================================================
+
+left_arm_controller:
+  ros__parameters:
+    joints:
+      - L_shoulder_joint1
+      - L_shoulder_joint2
+      - L_elbow_joint
+      - L_arm_joint
+      - L_wrist_joint1
+      - L_wrist_joint2
+      - L_wrist_joint3
+
+    command_interfaces:
+      - position
+
+    state_interfaces:
+      - position
+      - velocity
+
+    state_publish_rate: 50.0
+    action_monitor_rate: 20.0
+
+    allow_partial_joints_goal: false
+    allow_integration_in_goal_trajectories: true
+    allow_nonzero_velocity_at_trajectory_end: true
+
+    constraints:
+      stopped_velocity_tolerance: 0.05
+      goal_time: 2.0
+
+      L_shoulder_joint1:
+        trajectory: 0.1
+        goal: 0.05
+
+      L_shoulder_joint2:
+        trajectory: 0.1
+        goal: 0.05
+
+      L_elbow_joint:
+        trajectory: 0.1
+        goal: 0.05
+
+      L_arm_joint:
+        trajectory: 0.1
+        goal: 0.05
+
+      L_wrist_joint1:
+        trajectory: 0.1
+        goal: 0.05
+
+      L_wrist_joint2:
+        trajectory: 0.1
+        goal: 0.05
+
+      L_wrist_joint3:
+        trajectory: 0.1
+        goal: 0.05
+
+
+# ============================================================
+# Right Arm Controller
+# ============================================================
+
+right_arm_controller:
+  ros__parameters:
+    joints:
+      - R_shoulder_joint1
+      - R_shoulder_joint2
+      - R_elbow_joint
+      - R_arm_joint
+      - R_wrist_joint1
+      - R_wrist_joint2
+      - R_wrist_joint3
+
+    command_interfaces:
+      - position
+
+    state_interfaces:
+      - position
+      - velocity
+
+    state_publish_rate: 50.0
+    action_monitor_rate: 20.0
+
+    allow_partial_joints_goal: false
+    allow_integration_in_goal_trajectories: true
+    allow_nonzero_velocity_at_trajectory_end: true
+
+    constraints:
+      stopped_velocity_tolerance: 0.05
+      goal_time: 2.0
+
+      R_shoulder_joint1:
+        trajectory: 0.1
+        goal: 0.05
+
+      R_shoulder_joint2:
+        trajectory: 0.1
+        goal: 0.05
+
+      R_elbow_joint:
+        trajectory: 0.1
+        goal: 0.05
+
+      R_arm_joint:
+        trajectory: 0.1
+        goal: 0.05
+
+      R_wrist_joint1:
+        trajectory: 0.1
+        goal: 0.05
+
+      R_wrist_joint2:
+        trajectory: 0.1
+        goal: 0.05
+
+      R_wrist_joint3:
+        trajectory: 0.1
+        goal: 0.05
+
+
+# ============================================================
+# Left Hand Controller
+#
+# effort 명령 인터페이스와 PID를 사용합니다.
+# ============================================================
+
+left_hand_controller:
+  ros__parameters:
+    joints:
+      - L_gripper_joint1
+      - L_gripper_joint2
+
+    command_interfaces:
+      - effort
+
+    state_interfaces:
+      - position
+      - velocity
+
+    state_publish_rate: 50.0
+    action_monitor_rate: 20.0
+
+    allow_partial_joints_goal: false
+    allow_integration_in_goal_trajectories: true
+    allow_nonzero_velocity_at_trajectory_end: false
+
+    constraints:
+      stopped_velocity_tolerance: 0.01
+      goal_time: 7.0
+      L_gripper_joint1:
+        trajectory: 0.05
+        goal: 0.015
+
+      L_gripper_joint2:
+        trajectory: 0.05
+        goal: 0.015
+
+    gains:
+      L_gripper_joint1:
+        p: 250.0
+        i: 10.0
+        d: 5.0
+        i_clamp: 20.0
+        ff_velocity_scale: 0.0
+
+      L_gripper_joint2:
+        p: 250.0
+        i: 10.0
+        d: 5.0
+        i_clamp: 20.0
+        ff_velocity_scale: 0.0
+
+
+# ============================================================
+# Right Hand Controller
+#
+# effort 명령 인터페이스와 PID를 사용합니다.
+# ============================================================
+
+right_hand_controller:
+  ros__parameters:
+    joints:
+      - R_gripper_joint1
+      - R_gripper_joint2
+
+    command_interfaces:
+      - effort
+
+    state_interfaces:
+      - position
+      - velocity
+
+    state_publish_rate: 50.0
+    action_monitor_rate: 20.0
+
+    allow_partial_joints_goal: false
+    allow_integration_in_goal_trajectories: true
+    allow_nonzero_velocity_at_trajectory_end: false
+
+    constraints:
+      stopped_velocity_tolerance: 0.01
+      goal_time: 7.0
+
+      R_gripper_joint1:
+        trajectory: 0.05
+        goal: 0.015
+
+      R_gripper_joint2:
+        trajectory: 0.05
+        goal: 0.015
+
+    gains:
+      R_gripper_joint1:
+        p: 250.0
+        i: 10.0
+        d: 5.0
+        i_clamp: 20.0
+        ff_velocity_scale: 0.0
+
+      R_gripper_joint2:
+        p: 250.0
+        i: 10.0
+        d: 5.0
+        i_clamp: 20.0
+        ff_velocity_scale: 0.0

@@ -1,0 +1,1313 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="smart">
+  <link
+    name="base_link">
+    <inertial>
+      <origin
+        xyz="-3.45189425363918E-06 0.0976212850327993 -0.236213170939486"
+        rpy="0 0 0" />
+      <mass
+        value="38.6882560057236" />
+      <inertia
+        ixx="0.843308571169631"
+        ixy="2.34241448809362E-05"
+        ixz="-6.69094221517534E-06"
+        iyy="1.28448077765552"
+        iyz="0.00982993484658211"
+        izz="0.726147900517781" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://smart/meshes/visual/base_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://smart/meshes/visual/base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link
+    name="spine_link">
+    <inertial>
+      <origin
+        xyz="-2.34621350125863E-16 0.520069720474674 -0.000532010341015354"
+        rpy="0 0 0" />
+      <mass
+        value="8.68284028376323" />
+      <inertia
+        ixx="0.279504253872983"
+        ixy="-2.38290065105924E-16"
+        ixz="-6.99151589655783E-17"
+        iyy="0.0354954044585682"
+        iyz="-0.00191443776537777"
+        izz="0.277631799418552" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://smart/meshes/visual/spine_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://smart/meshes/visual/spine_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="spine_joint"
+    type="prismatic">
+    <origin
+      xyz="-0.00015 0.282 0.1591"
+      rpy="1.5708 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="spine_link" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="0"
+      upper="0.32"
+      effort="1000"
+      velocity="1" />
+  </joint>
+  <link
+    name="head_link">
+    <inertial>
+      <origin
+        xyz="-0.000292281779905169 0.12761617987338 -0.0177098607102357"
+        rpy="0 0 0" />
+      <mass
+        value="4.8215332360645" />
+      <inertia
+        ixx="0.0141113596144079"
+        ixy="5.71051972157381E-06"
+        ixz="9.80473703483256E-06"
+        iyy="0.0119867746015925"
+        iyz="-0.000122512828570302"
+        izz="0.0160493917273051" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://smart/meshes/visual/head_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://smart/meshes/visual/head_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="head_joint"
+    type="revolute">
+    <origin
+      xyz="0 0.737 -0.0285"
+      rpy="3.1416 0 3.1416" />
+    <parent
+      link="spine_link" />
+    <child
+      link="head_link" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="-1.047"
+      upper="1.047"
+      effort="100"
+      velocity="1" />
+  </joint>
+  <link
+    name="L_shoulder_link1">
+    <inertial>
+      <origin
+        xyz="0.0736110113498467 0.0685513754686811 0.117883172407885"
+        rpy="0 0 0" />
+      <mass
+        value="0.811013751751007" />
+      <inertia
+        ixx="0.00217478390455272"
+        ixy="-0.000519612950766097"
+        ixz="-0.000893543311738719"
+        iyy="0.00282404285801994"
+        iyz="-0.000643307697703335"
+        izz="0.00209188607690892" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://smart/meshes/visual/L_shoulder_link1.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://smart/meshes/visual/L_shoulder_link1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="L_shoulder_joint1"
+    type="revolute">
+    <origin
+      xyz="0.057382 0.65094 0.02"
+      rpy="0.26336 1.5708 0" />
+    <parent
+      link="spine_link" />
+    <child
+      link="L_shoulder_link1" />
+    <axis
+      xyz="0 0.5027 0.86446" />
+    <limit
+      lower="-3.1416"
+      upper="1.57"
+      effort="100"
+      velocity="1" />
+  </joint>
+  <link
+    name="L_shoulder_link2">
+    <inertial>
+      <origin
+        xyz="0 0.00585079303821534 0.0138521640497378"
+        rpy="0 0 0" />
+      <mass
+        value="0.612989243191461" />
+      <inertia
+        ixx="0.00106391078498058"
+        ixy="-4.25941777354883E-21"
+        ixz="-2.35996195519629E-20"
+        iyy="0.00102744832981917"
+        iyz="-4.92703804144299E-05"
+        izz="0.000647299686364758" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://smart/meshes/visual/L_shoulder_link2.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://smart/meshes/visual/L_shoulder_link2.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="L_shoulder_joint2"
+    type="revolute">
+    <origin
+      xyz="0 0.083134 0.14296"
+      rpy="-1.5708 -1.3074 1.5708" />
+    <parent
+      link="L_shoulder_link1" />
+    <child
+      link="L_shoulder_link2" />
+    <axis
+      xyz="0 0 -1" />
+    <limit
+      lower="-3.1416"
+      upper="1.3962"
+      effort="100"
+      velocity="1" />
+  </joint>
+  <link
+    name="L_elbow_link">
+    <inertial>
+      <origin
+        xyz="0 0.019445698038963 0.120802188000584"
+        rpy="0 0 0" />
+      <mass
+        value="0.548695894413382" />
+      <inertia
+        ixx="0.00204517174617741"
+        ixy="9.92428061111552E-21"
+        ixz="-1.41524948556297E-20"
+        iyy="0.00185536473249283"
+        iyz="-0.000454708931887007"
+        izz="0.0004883799190721" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://smart/meshes/visual/L_elbow_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://smart/meshes/visual/L_elbow_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="L_elbow_joint"
+    type="revolute">
+    <origin
+      xyz="0 -0.0142 0.02759"
+      rpy="1.5708 1.5708 0" />
+    <parent
+      link="L_shoulder_link2" />
+    <child
+      link="L_elbow_link" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-1.047"
+      upper="1.047"
+      effort="100"
+      velocity="1" />
+  </joint>
+  <link
+    name="L_arm_link">
+    <inertial>
+      <origin
+        xyz="0.00287470050813765 0 -0.0695202377015489"
+        rpy="0 0 0" />
+      <mass
+        value="0.349302701616597" />
+      <inertia
+        ixx="0.00100905264474334"
+        ixy="-3.29015370159423E-20"
+        ixz="-6.44452264898849E-05"
+        iyy="0.000981242973388054"
+        iyz="-3.61844091816823E-19"
+        izz="0.000147653970517133" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://smart/meshes/visual/L_arm_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://smart/meshes/visual/L_arm_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="L_arm_joint"
+    type="revolute">
+    <origin
+      xyz="0 0 0.16339"
+      rpy="3.1416 0 -1.5708" />
+    <parent
+      link="L_elbow_link" />
+    <child
+      link="L_arm_link" />
+    <axis
+      xyz="1 0 0" />
+    <limit
+      lower="-0.0001"
+      upper="2.2689"
+      effort="100"
+      velocity="1" />
+  </joint>
+  <link
+    name="L_wrist_link1">
+    <inertial>
+      <origin
+        xyz="2.77555756156289E-17 3.39468203547355E-10 0.0319659183760887"
+        rpy="0 0 0" />
+      <mass
+        value="0.0960643867882864" />
+      <inertia
+        ixx="4.89030994364242E-05"
+        ixy="-1.01272885729655E-12"
+        ixz="-1.01476707012199E-20"
+        iyy="4.57794930572152E-05"
+        iyz="-3.10032502476075E-12"
+        izz="2.27306059471561E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://smart/meshes/visual/L_wrist_link1.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://smart/meshes/visual/L_wrist_link1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="L_wrist_joint1"
+    type="revolute">
+    <origin
+      xyz="0.0001 0 -0.1438"
+      rpy="3.1416 0 -1.5708" />
+    <parent
+      link="L_arm_link" />
+    <child
+      link="L_wrist_link1" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-2.2689"
+      upper="2.2689"
+      effort="100"
+      velocity="1" />
+  </joint>
+  <link
+    name="L_wrist_link2">
+    <inertial>
+      <origin
+        xyz="-0.0244350942823499 0 0"
+        rpy="0 0 0" />
+      <mass
+        value="0.0909906053784561" />
+      <inertia
+        ixx="4.15101831679847E-05"
+        ixy="5.05177043034512E-20"
+        ixz="2.94045009674319E-22"
+        iyy="6.86922199286727E-05"
+        iyz="-2.57847891095984E-21"
+        izz="6.43740074269287E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://smart/meshes/visual/L_wrist_link2.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://smart/meshes/visual/L_wrist_link2.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="L_wrist_joint2"
+    type="revolute">
+    <origin
+      xyz="0 0 0.05"
+      rpy="3.1416 1.5708 0" />
+    <parent
+      link="L_wrist_link1" />
+    <child
+      link="L_wrist_link2" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-1.57"
+      upper="1.57"
+      effort="100"
+      velocity="1" />
+  </joint>
+  <link
+    name="L_wrist_link3">
+    <inertial>
+      <origin
+        xyz="0 1.41553435639707E-15 0.0527763544794221"
+        rpy="0 0 0" />
+      <mass
+        value="0.406391745654358" />
+      <inertia
+        ixx="0.000451747437956348"
+        ixy="2.04282893057408E-19"
+        ixz="-1.55400048191451E-20"
+        iyy="0.000408197440335755"
+        iyz="4.37939196482341E-20"
+        izz="0.000407624666547998" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://smart/meshes/visual/L_wrist_link3.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://smart/meshes/visual/L_wrist_link3.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="L_wrist_joint3"
+    type="revolute">
+    <origin
+      xyz="-0.065 0 0"
+      rpy="3.1416 1.5708 0" />
+    <parent
+      link="L_wrist_link2" />
+    <child
+      link="L_wrist_link3" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="-1.6"
+      upper="1.6"
+      effort="100"
+      velocity="1" />
+  </joint>
+  <link
+    name="L_end_link">
+    <inertial>
+      <origin
+        xyz="0 -1.05367381486587E-11 0.000499999999999973"
+        rpy="0 0 0" />
+      <mass
+        value="1E-06" />
+      <inertia
+        ixx="1.66666666666667E-13"
+        ixy="-6.61189378857425E-30"
+        ixz="1.85387872707471E-30"
+        iyy="1.66666666666667E-13"
+        iyz="1.35957902311021E-30"
+        izz="1.66666666666667E-13" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 -0.099 -0.0005"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://smart/meshes/visual/L_end_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 -0.099 -0.0005"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://smart/meshes/visual/L_end_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="L_end_joint"
+    type="fixed">
+    <origin
+      xyz="0 0.000 0.1745"
+      rpy="1.5708 0 0" />
+    <parent
+      link="L_wrist_link3" />
+    <child
+      link="L_end_link" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link
+    name="L_gripper_link1">
+    <inertial>
+      <origin
+        xyz="0.0919150400864642 -0.00849726573212214 0.0584927005533061"
+        rpy="0 0 0" />
+      <mass
+        value="0.185973" />
+      <inertia
+        ixx="0.000264171056375625"
+        ixy="3.26605754228836E-05"
+        ixz="-8.74472366419173E-05"
+        iyy="0.000358739390553127"
+        iyz="4.3485330038231E-05"
+        izz="0.000184966249846751" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://smart/meshes/visual/L_gripper_link1.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://smart/meshes/visual/L_gripper_link1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="L_gripper_joint1"
+    type="prismatic">
+    <origin
+      xyz="0.03 -0.0139999999999984 0.076"
+      rpy="0 0 3.14159265358979" />
+    <parent
+      link="L_wrist_link3" />
+    <child
+      link="L_gripper_link1" />
+    <axis
+      xyz="1 0 0" />
+    <limit
+      lower="-0.058"
+      upper="0.002"
+      effort="100"
+      velocity="1" />
+  </joint>
+  <link
+    name="L_gripper_link2">
+    <inertial>
+      <origin
+        xyz="0.0619150400864641 -0.00849726573212223 0.0584927005533061"
+        rpy="0 0 0" />
+      <mass
+        value="0.185973" />
+      <inertia
+        ixx="0.000264171056375626"
+        ixy="3.26605754228838E-05"
+        ixz="-8.74472366419176E-05"
+        iyy="0.000358739390553127"
+        iyz="4.34853300382312E-05"
+        izz="0.000184966249846751" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://smart/meshes/visual/L_gripper_link2.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://smart/meshes/visual/L_gripper_link2.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="L_gripper_joint2"
+    type="prismatic">
+    <origin
+      xyz="0 0.0140000000000017 0.0760000000000001"
+      rpy="0 0 0" />
+    <parent
+      link="L_wrist_link3" />
+    <child
+      link="L_gripper_link2" />
+    <axis
+      xyz="1 0 0" />
+    <limit
+      lower="-0.058"
+      upper="0.002"
+      effort="100"
+      velocity="1" />
+  </joint>
+  <link
+    name="R_shoulder_link1">
+    <inertial>
+      <origin
+        xyz="0.0736110113498467 -0.0502839443076782 0.0864699042965032"
+        rpy="0 0 0" />
+      <mass
+        value="0.811013751751007" />
+      <inertia
+        ixx="0.00217478390455272"
+        ixy="0.000519612950766098"
+        ixz="-0.000893543311738717"
+        iyy="0.00282404285801994"
+        iyz="0.000643307697703336"
+        izz="0.00209188607690893" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://smart/meshes/visual/R_shoulder_link1.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://smart/meshes/visual/R_shoulder_link1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="R_shoulder_joint1"
+    type="revolute">
+    <origin
+      xyz="-0.092467 0.6604 0.02"
+      rpy="2.8782 1.5708 0" />
+    <parent
+      link="spine_link" />
+    <child
+      link="R_shoulder_link1" />
+    <axis
+      xyz="0 0.5027 -0.86446" />
+    <limit
+      lower="-1.57"
+      upper="3.1416"
+      effort="100"
+      velocity="1" />
+  </joint>
+  <link
+    name="R_shoulder_link2">
+    <inertial>
+      <origin
+        xyz="2.77555756156289E-17 0.00585079303821556 0.0138521640497377"
+        rpy="0 0 0" />
+      <mass
+        value="0.612989243191461" />
+      <inertia
+        ixx="0.00106391078498058"
+        ixy="3.4946148321144E-20"
+        ixz="-1.13003388716396E-20"
+        iyy="0.00102744832981917"
+        iyz="-4.92703804144299E-05"
+        izz="0.000647299686364758" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://smart/meshes/visual/R_shoulder_link2.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://smart/meshes/visual/R_shoulder_link2.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="R_shoulder_joint2"
+    type="revolute">
+    <origin
+      xyz="0 -0.064867 0.11155"
+      rpy="-1.5708 1.3074 1.5708" />
+    <parent
+      link="R_shoulder_link1" />
+    <child
+      link="R_shoulder_link2" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-3.1416"
+      upper="1.3962"
+      effort="100"
+      velocity="1" />
+  </joint>
+  <link
+    name="R_elbow_link">
+    <inertial>
+      <origin
+        xyz="-5.55111512312578E-17 0.0194456980389629 0.120802188000584"
+        rpy="0 0 0" />
+      <mass
+        value="0.548695894413381" />
+      <inertia
+        ixx="0.00204517174617741"
+        ixy="-7.61593356855342E-21"
+        ixz="-1.71792828687715E-20"
+        iyy="0.00185536473249283"
+        iyz="-0.000454708931887005"
+        izz="0.000488379919072099" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://smart/meshes/visual/R_elbow_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://smart/meshes/visual/R_elbow_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="R_elbow_joint"
+    type="revolute">
+    <origin
+      xyz="0 -0.0142 0.02759"
+      rpy="1.5708 -1.5708 0" />
+    <parent
+      link="R_shoulder_link2" />
+    <child
+      link="R_elbow_link" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-1.047"
+      upper="1.047"
+      effort="100"
+      velocity="1" />
+  </joint>
+  <link
+    name="R_arm_link">
+    <inertial>
+      <origin
+        xyz="0.00287470050813776 0 -0.0695202377015489"
+        rpy="0 0 0" />
+      <mass
+        value="0.349302701616597" />
+      <inertia
+        ixx="0.00100905264474334"
+        ixy="8.28145098954901E-21"
+        ixz="-6.44452264898849E-05"
+        iyy="0.000981242973388054"
+        iyz="1.65141809295955E-19"
+        izz="0.000147653970517133" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://smart/meshes/visual/R_arm_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://smart/meshes/visual/R_arm_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="R_arm_joint"
+    type="revolute">
+    <origin
+      xyz="0 0 0.16339"
+      rpy="3.1416 0 -1.5708" />
+    <parent
+      link="R_elbow_link" />
+    <child
+      link="R_arm_link" />
+    <axis
+      xyz="1 0 0" />
+    <limit
+      lower="-2.2689"
+      upper="0.0001"
+      effort="100"
+      velocity="1" />
+  </joint>
+  <link
+    name="R_wrist_link1">
+    <inertial>
+      <origin
+        xyz="-2.77555756156289E-17 3.39468231302931E-10 0.0319659183760887"
+        rpy="0 0 0" />
+      <mass
+        value="0.0960643867882864" />
+      <inertia
+        ixx="4.89030994364241E-05"
+        ixy="-1.01272886505541E-12"
+        ixz="1.38050614209373E-20"
+        iyy="4.57794930572152E-05"
+        iyz="-3.100325050194E-12"
+        izz="2.27306059471561E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://smart/meshes/visual/R_wrist_link1.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://smart/meshes/visual/R_wrist_link1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="R_wrist_joint1"
+    type="revolute">
+    <origin
+      xyz="0.0001 0 -0.1438"
+      rpy="3.1416 0 -1.5708" />
+    <parent
+      link="R_arm_link" />
+    <child
+      link="R_wrist_link1" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-2.2689"
+      upper="2.2689"
+      effort="100"
+      velocity="1" />
+  </joint>
+  <link
+    name="R_wrist_link2">
+    <inertial>
+      <origin
+        xyz="-0.0244350942823501 0 -8.32667268468867E-17"
+        rpy="0 0 0" />
+      <mass
+        value="0.0909906053784562" />
+      <inertia
+        ixx="4.15101831679848E-05"
+        ixy="4.47274400155799E-20"
+        ixz="3.53943206794531E-20"
+        iyy="6.8692219928673E-05"
+        iyz="2.57868743567733E-21"
+        izz="6.43740074269292E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://smart/meshes/visual/R_wrist_link2.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://smart/meshes/visual/R_wrist_link2.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="R_wrist_joint2"
+    type="revolute">
+    <origin
+      xyz="0 0 0.05"
+      rpy="3.1416 1.5708 0" />
+    <parent
+      link="R_wrist_link1" />
+    <child
+      link="R_wrist_link2" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-1.57"
+      upper="1.57"
+      effort="100"
+      velocity="1" />
+  </joint>
+  <link
+    name="R_wrist_link3">
+    <inertial>
+      <origin
+        xyz="2.77555756156289E-17 -1.9151347174784E-15 0.0527763544794222"
+        rpy="0 0 0" />
+      <mass
+        value="0.406391745654358" />
+      <inertia
+        ixx="0.000451747437956348"
+        ixy="1.66832855605933E-19"
+        ixz="1.40987307456887E-20"
+        iyy="0.000408197440335755"
+        iyz="2.89424677543592E-21"
+        izz="0.000407624666547998" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://smart/meshes/visual/R_wrist_link3.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://smart/meshes/visual/R_wrist_link3.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="R_wrist_joint3"
+    type="revolute">
+    <origin
+      xyz="-0.065 0 0"
+      rpy="3.1416 1.5708 0" />
+    <parent
+      link="R_wrist_link2" />
+    <child
+      link="R_wrist_link3" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="-1.6"
+      upper="1.6"
+      effort="100"
+      velocity="1" />
+  </joint>
+  <link
+    name="R_end_link">
+    <inertial>
+      <origin
+        xyz="-2.77555756156289E-17 5.55111512312578E-17 -0.000499999999999973"
+        rpy="0 0 0" />
+      <mass
+        value="1E-06" />
+      <inertia
+        ixx="1.66666666666667E-13"
+        ixy="2.0882996711082E-29"
+        ixz="1.47705040031634E-29"
+        iyy="1.66666666666667E-13"
+        iyz="6.02330964879658E-30"
+        izz="1.66666666666667E-13" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0.099 0.0005"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://smart/meshes/visual/R_end_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0.099 0.0005"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://smart/meshes/visual/R_end_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="R_end_joint"
+    type="fixed">
+    <origin
+      xyz="0 0 0.1745"
+      rpy="-1.5708 0 0" />
+    <parent
+      link="R_wrist_link3" />
+    <child
+      link="R_end_link" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link
+    name="R_gripper_link1">
+    <inertial>
+      <origin
+        xyz="0.0919150400864642 -0.00849726573212212 0.0584927005533061"
+        rpy="0 0 0" />
+      <mass
+        value="0.185973" />
+      <inertia
+        ixx="0.000264171056375626"
+        ixy="3.26605754228837E-05"
+        ixz="-8.74472366419176E-05"
+        iyy="0.000358739390553128"
+        iyz="4.34853300382312E-05"
+        izz="0.000184966249846751" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://smart/meshes/visual/R_gripper_link1.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://smart/meshes/visual/R_gripper_link1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="R_gripper_joint1"
+    type="prismatic">
+    <origin
+      xyz="0.03 -0.014 0.076"
+      rpy="0 0 3.1416" />
+    <parent
+      link="R_wrist_link3" />
+    <child
+      link="R_gripper_link1" />
+    <axis
+      xyz="1 0 0" />
+    <limit
+      lower="-0.058"
+      upper="0.002"
+      effort="100"
+      velocity="1" />
+  </joint>
+  <link
+    name="R_gripper_link2">
+    <inertial>
+      <origin
+        xyz="0.0919150400864642 -0.00849726573212206 0.0584927005533061"
+        rpy="0 0 0" />
+      <mass
+        value="0.185973" />
+      <inertia
+        ixx="0.000264171056375626"
+        ixy="3.26605754228836E-05"
+        ixz="-8.74472366419175E-05"
+        iyy="0.000358739390553128"
+        iyz="4.3485330038231E-05"
+        izz="0.000184966249846751" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://smart/meshes/visual/R_gripper_link2.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://smart/meshes/visual/R_gripper_link2.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="R_gripper_joint2"
+    type="prismatic">
+    <origin
+      xyz="-0.03 0.014 0.076"
+      rpy="0 0 0" />
+    <parent
+      link="R_wrist_link3" />
+    <child
+      link="R_gripper_link2" />
+    <axis
+      xyz="1 0 0" />
+    <limit
+      lower="-0.058"
+      upper="0.002"
+      effort="100"
+      velocity="1" />
+  </joint>
+</robot>

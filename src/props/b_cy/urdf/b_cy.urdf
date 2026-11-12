@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="b_cy">
+  <link
+    name="b_link">
+    <inertial>
+      <origin
+        xyz="5.81917895226714E-17 8.91764993947103E-06 0.00945527294392016"
+        rpy="0 0 0" />
+      <mass
+        value="0.280342917352886" />
+      <inertia
+        ixx="0.000438300098266694"
+        ixy="0.304910883875324E-18"
+        ixz="-0.120018082075724E-18"
+        iyy="0.000436340120560819"
+        iyz="0.236381823595005E-07"
+        izz="0.000104099389241408" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://b_cy/meshes/visual/b_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 0 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://b_cy/meshes/visual/b_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+
+  <gazebo reference="b_link">
+    <mu1>0.8</mu1>
+    <mu2>0.8</mu2>
+    <kp>100000.0</kp>
+    <kd>20.0</kd>
+    <minDepth>0.0001</minDepth>
+    <maxVel>0.02</maxVel>
+  </gazebo>
+
+  <!-- 조립 완료 후 B를 기준으로 A를 고정합니다. 생성 직후에는
+       cy_spwan.py와 pick_a_b.py가 detach를 발행합니다. -->
+  <gazebo>
+    <plugin
+      filename="gz-sim-detachable-joint-system"
+      name="gz::sim::systems::DetachableJoint">
+      <parent_link>b_link</parent_link>
+      <child_model>a_cylinder</child_model>
+      <child_link>a_link</child_link>
+      <detach_topic>/assembly/b_a_fixed_joint/detach</detach_topic>
+      <attach_topic>/assembly/b_a_fixed_joint/attach</attach_topic>
+      <output_topic>/assembly/b_a_fixed_joint/state</output_topic>
+      <suppress_child_warning>true</suppress_child_warning>
+    </plugin>
+  </gazebo>
+
+</robot>

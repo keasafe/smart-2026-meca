@@ -1,0 +1,56 @@
+<sdf version="1.11">
+  <model name="b_cy">
+    <link name="b_link">
+      <inertial>
+        <pose>5.8191789522671397e-17 8.9176499394710299e-06 0.0094552729439201597 0 0 0</pose>
+        <mass>0.28034291735288602</mass>
+        <inertia>
+          <ixx>0.00043830009826669402</ixx>
+          <ixy>3.0491088387532401e-19</ixy>
+          <ixz>-1.2001808207572401e-19</ixz>
+          <iyy>0.00043634012056081899</iyy>
+          <iyz>2.3638182359500501e-08</iyz>
+          <izz>0.00010409938924140801</izz>
+        </inertia>
+      </inertial>
+      <collision name="b_link_collision">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>package://b_cy/meshes/visual/b_link.STL</uri>
+          </mesh>
+        </geometry>
+        <surface>
+          <contact>
+            <ode>
+              <kp>100000</kp>
+              <kd>20</kd>
+              <max_vel>0.02</max_vel>
+              <min_depth>0.0001</min_depth>
+            </ode>
+          </contact>
+          <friction>
+            <ode>
+              <mu>0.8</mu>
+              <mu2>0.8</mu2>
+            </ode>
+          </friction>
+        </surface>
+      </collision>
+      <visual name="b_link_visual">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>package://b_cy/meshes/visual/b_link.STL</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>1 0 1 1</diffuse>
+          <ambient>1 0 1 1</ambient>
+        </material>
+      </visual>
+    </link>
+  </model>
+</sdf>
