@@ -138,3 +138,8 @@ python3 <이 저장소>/scripts/pick_mov_me.py
 - `scripts/`의 파일은 ROS 패키지 노드가 아니라 단독 스크립트입니다. workspace를 source한 셸에서 `python3`로 실행합니다.
 - `pick_mov_me.py` 자체는 Gazebo의 접촉 센서나 fixed-joint attach를 쓰지 않습니다(MoveIt + ros2_control만 사용). 그 방식의 Gazebo 버전은 `history/2026-07-31_expo-scripts/pick_a_b.py`입니다.
 - Gazebo에서 A·B 부품을 집어 조립하는 데모 영상(`a,b_pick&place.mp4`, 07-27)은 domon의 개인 Drive에 있고, 저장소에는 넣지 않았습니다.
+
+- ## 6. 문제
+
+본 자료들은 대회가 모두 끝난후 한번에 업로드한 자료로 대회중 임시로 교체하거나 고정시켜둔 값들이 적용되어있다.
+또한 개인 작업한 자료들이기 때문에 팀원들이 작업한 연계 자료들은 빠져있다.
